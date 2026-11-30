@@ -1,0 +1,6 @@
+# Only the published site is tracked; everything else stays local.
+/*
+!/index.html
+!/fonts/
+!/.gitignore
+!/.nojekyll
