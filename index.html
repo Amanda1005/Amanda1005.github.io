@@ -226,6 +226,10 @@
     column-gap: clamp(2rem, 5vw, 4.5rem);
   }
   .live { color: var(--accent-ink); font-weight: 600; }
+  .shot { margin: 0; }
+  .shot a { display: block; }
+  .shot img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); border-radius: 6px; }
+  .shot figcaption { margin-top: 0.5rem; font-size: 0.875rem; color: var(--ink-3); }
 
   /* Other analysis: compact list in the last grid cell */
   .other-list { margin: 0.25rem 0 0; padding: 0; list-style: none; max-width: var(--measure); }
@@ -365,7 +369,7 @@
   <section id="projects" aria-labelledby="proj-title">
     <div class="sec-head">
       <h2 id="proj-title">Projects</h2>
-      <p>A live scam-check app, plus fraud detection, on-chain risk monitoring, LLM security, credit risk and demand forecasting.</p>
+      <p>A live scam-check app, a customer and revenue dashboard, plus fraud detection, on-chain risk monitoring, LLM security, credit risk and demand forecasting.</p>
     </div>
 
     <div class="projects">
@@ -383,6 +387,25 @@
           </ul>
         </div>
         <div class="links"><a class="link-btn primary" href="https://apps.apple.com/au/app/icheck-scam-check/id6820719824" target="_blank" rel="noopener noreferrer">View on the App Store</a></div>
+      </article>
+
+      <article class="project featured">
+        <div class="meta"><span class="year">2026</span><span>Python · Power BI · DAX</span></div>
+        <h3>E-Commerce Customer &amp; Revenue Analysis</h3>
+        <div class="body">
+          <div>
+            <p class="summary">Where a UK online retailer’s £20.2M revenue comes from, and which customers to protect. 1M+ transactions, two-page Power BI dashboard.</p>
+            <ul class="points">
+              <li>Top 20% of customers drive 77% of revenue; Champions are 31% of customers but 76% of revenue.</li>
+              <li>72% of customers reorder, but only 23% buy again the month after their first order.</li>
+            </ul>
+          </div>
+          <figure class="shot">
+            <a href="https://github.com/Amanda1005/E-Commerce-Customer-Revenue-Analysis" target="_blank" rel="noopener noreferrer"><img src="images/ecommerce-dashboard.jpg" width="1600" height="925" loading="lazy" alt="Power BI sales dashboard: £20.2M revenue, 39,579 orders, monthly revenue peaking every November, top 10 products and international markets"></a>
+            <figcaption>Page 1 of 2: Sales Performance</figcaption>
+          </figure>
+        </div>
+        <div class="links"><a class="link-btn" href="https://github.com/Amanda1005/E-Commerce-Customer-Revenue-Analysis" target="_blank" rel="noopener noreferrer">GitHub</a><a class="link-btn" href="https://github.com/Amanda1005/E-Commerce-Customer-Revenue-Analysis/blob/main/powerbi/ecommerce_dashboard.pdf" target="_blank" rel="noopener noreferrer">Dashboard PDF</a></div>
       </article>
 
       <article class="project">
@@ -444,7 +467,6 @@
         <div class="meta"><span class="year">2025</span><span>SQL · Python · Power BI</span></div>
         <h3 id="other-title">Other analysis</h3>
         <ul class="other-list">
-          <li><a href="https://github.com/Amanda1005/E-Commerce-Customer-Revenue-Analysis" target="_blank" rel="noopener noreferrer">E-Commerce Customer &amp; Revenue</a><span>RFM segmentation of 1M+ transactions: the top 20% of customers drive 77% of revenue.</span></li>
           <li><a href="https://github.com/Amanda1005/Australian_Commodities_Market_Analysis" target="_blank" rel="noopener noreferrer">Australian Commodities Market</a><span>Iron ore, gold and AUD/USD drivers for rate-shock scenarios.</span></li>
         </ul>
       </aside>
@@ -461,7 +483,7 @@
       <div><dt>On-chain analytics</dt><dd>Dune SQL, wash-trading detection, liquidation risk monitoring, automated alerting</dd></div>
       <div><dt>Data &amp; analysis</dt><dd>Python, SQL, RFM segmentation, A/B testing, correlation analysis</dd></div>
       <div><dt>Forecasting &amp; ML apps</dt><dd>LSTM (TensorFlow), Prophet, reinforcement learning (PPO), FastAPI, Streamlit, GitHub Actions</dd></div>
-<div><dt>Reporting</dt><dd>Power BI dashboards, D3.js interactive visualisation</dd></div>
+      <div><dt>Reporting</dt><dd>Power BI dashboards (DAX measures, cohort heatmaps), D3.js interactive visualisation</dd></div>
     </dl>
   </section>
 
