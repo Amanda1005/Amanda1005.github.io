@@ -228,11 +228,6 @@
   .live { color: var(--accent-ink); font-weight: 600; }
 
   /* Other analysis: compact list in the last grid cell */
-  .other-list { margin: 0.25rem 0 0; padding: 0; list-style: none; max-width: var(--measure); }
-  .other-list li { padding: 0.85rem 0; border-top: 1px solid var(--rule); }
-  .other-list li:first-child { border-top: 0; padding-top: 0.25rem; }
-  .other-list a { display: block; font-weight: 600; margin-bottom: 0.2rem; }
-  .other-list span { display: block; color: var(--ink-2); font-size: 0.9375rem; }
 
   /* Skills: ruled definition list */
   .skills { margin: 0; }
@@ -455,14 +450,16 @@
         <div class="links"><a class="link-btn" href="https://github.com/Amanda1005/MedStock-AU" target="_blank" rel="noopener noreferrer">GitHub</a></div>
       </article>
 
-      <aside class="project other" aria-labelledby="other-title">
+      <article class="project">
         <div class="meta"><span class="year">2026</span><span>Python · Power BI · RBA data</span></div>
-        <h3 id="other-title">Other analysis</h3>
-        <ul class="other-list">
-          <li><a href="https://github.com/Amanda1005/Australian_Commodities_Market_Analysis" target="_blank" rel="noopener noreferrer">Australian Commodities Market</a><span>Gold, iron ore and the Australian dollar through the 2018–2025 RBA rate cycle.</span></li>
+        <h3>Australian Commodities &amp; the RBA Rate Cycle</h3>
+        <p class="summary">Tracks gold, iron ore and the Australian dollar through the 2018–2025 RBA rate cycle.</p>
+        <ul class="points">
+          <li>Gold in Australian dollars rose 3.9x, as a weaker dollar added to the global rally.</li>
+          <li>Showed the −0.69 link between the cash rate and the dollar is a trend effect: on monthly changes it drops to −0.04.</li>
         </ul>
         <div class="links"><a class="link-btn" href="https://github.com/Amanda1005/Australian_Commodities_Market_Analysis" target="_blank" rel="noopener noreferrer">GitHub</a><a class="link-btn" href="files/commodities-dashboard.pdf" target="_blank" rel="noopener noreferrer">Dashboard PDF</a></div>
-      </aside>
+      </article>
     </div>
   </section>
 
